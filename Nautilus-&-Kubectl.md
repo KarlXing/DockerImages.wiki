@@ -23,3 +23,5 @@ spec:
 3. delete persistent volume.  
 `kubectl delete pvc pvname`
 
+### GPU/CPU Usage Alert
+When the overall GPU/CPU Usage is under a threshold like 50%, there will be warning emails from nautilus system. However, for some reinforcement learning tasks, it's sort of an unsolvable problem cause the training data is generated on the fly. One solution is using weaker GPUs. Another solution is creating a GPU hungry job even doing nothing.
